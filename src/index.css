@@ -1,0 +1,115 @@
+*
+{
+    margin: 0;
+    padding: 0;
+  
+}
+body
+{
+    /* background: linear-gradient(135deg, #2350b0, #bc16a6); */
+    background-image: url(mi.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#box
+{
+     background-image: url(logo.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    /* background: linear-gradient(135deg, #e1269f, #095be9); */
+    border: 2px solid black;
+    border-radius: 20px 20px 20px 20px;
+    height: 34rem;
+    width: 30rem;
+    text-align: center;
+    padding:25px;
+    margin: 100px auto;
+}
+#box:hover
+{
+    /* background: linear-gradient(135deg, #2350b0, #bc16a6); */
+   
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+h1{
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #0321e6;
+    font-style: italic;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+#info
+{
+    height: 12em;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    row-gap: 15px;
+    column-gap: 30px;
+    align-items: center;
+    justify-content: start;
+    font-weight: bold;
+    font-size:25px;
+}
+label
+{
+    font-weight: bolder;
+    font-size: 38.5px;
+    color: #9286b0;
+}
+span
+{
+     height: 3rem;
+    width: 7.5rem;
+    font-size: 13px;
+    font-weight: bold;
+    font-style: oblique;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+     background: linear-gradient(135deg, #14acd6, #f218e3);
+     border-radius: 10px;
+}
+#buttons
+{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: center;
+    padding-top: 4rem;
+}
+button
+{
+    height: 3rem;
+    width: 4.5rem;
+    font-size: 13px;
+    font-weight: bold;
+    font-style: oblique;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+     background: linear-gradient(135deg, #14acd6, #f218e3);
+     border-radius: 10px;
+    
+}
+button:hover
+{
+    background: linear-gradient(135deg, #81a0e4, #bc16a6);
+     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+#out
+{
+    text-align: center;
+}
+#wic
+{
+    background: linear-gradient(135deg, #f218e3, #ff0000);
+    margin-top: 2rem;
+    width: 90px;
+    font-size:20px;
+    font-weight: bold;
+    border-radius: 10px;
+}
+span
+{
+    font-size:37px;
+    font-weight: bolder;
+    color: greenyellow;
+}
